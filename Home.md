@@ -1,1 +1,1 @@
-Welcome to the ChefWorkbench-MinecraftMod wiki!
+see [Chef's Workbench Recipe Guide](https://github.com/TamKungZ/ChefWorkbench-MinecraftMod/wiki/Chef's-Workbench-Recipe-Guide)
